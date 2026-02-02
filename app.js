@@ -10,3 +10,8 @@ function login(username, password) {
 function processPayment(amount, currency) {
   console.log(`Processing payment: ${amount} ${currency}`);
 }
+
+// Notification system
+function sendNotification(message, type) {
+  console.log(`[${type}] ${message}`);
+}

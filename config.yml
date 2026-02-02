@@ -11,3 +11,8 @@ payments:
   provider: "stripe"
   currency: "USD"
   enabled: true
+
+notifications:
+  email: true
+  sms: false
+  push: true
