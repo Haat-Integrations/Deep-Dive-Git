@@ -5,3 +5,8 @@ console.log('Hello, World!');
 function login(username, password) {
   console.log('Login attempt for:', username);
 }
+
+// Payment processing
+function processPayment(amount, currency) {
+  console.log(`Processing payment: ${amount} ${currency}`);
+}

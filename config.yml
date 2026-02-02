@@ -6,3 +6,8 @@ auth:
   login:
     enabled: true
     timeout: 300
+
+payments:
+  provider: "stripe"
+  currency: "USD"
+  enabled: true
